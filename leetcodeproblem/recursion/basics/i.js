@@ -318,4 +318,132 @@ function  odd(n) {
    return [n,...odd(n-1)]
 
 }
-console.log(odd(3));
+// console.log(odd(3));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//  revise 
+
+function abs(){
+    console.log("hi");
+    abs()
+}
+// abs()   // it will give you the  maximum stack error .
+
+
+ cnt =1
+function abs(){
+    if(cnt == 4) return ;
+    console.log("hi");
+    cnt++
+    abs()
+}
+// abs()
+
+
+
+
+
+//  print name 5 times
+
+cnt =1
+function printName(name) {
+    if(cnt  === 6) return
+    console.log(name , cnt);
+    cnt++
+    printName(name)
+}
+// printName('zain')
+
+
+//  print 1 to n 
+
+
+let num =1
+function printN(n) {
+    if(num  > n) return
+    console.log(num);
+    num++
+    printN(n)
+}
+console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++")
+console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++")
+console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++")
+console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++")
+console.log("++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++")
+
+
+// printN(19)
+
+
+function printN(n) {
+    if(n == 0) return ;
+    console.log(n);
+    
+    printN(n-1)
+}
+// printN(10)
+
+
+function printNbyBack(n) {
+    if(n == 0) return
+    
+    printNbyBack(n-1)
+    console.log(n)
+}
+
+printNbyBack(10)
+

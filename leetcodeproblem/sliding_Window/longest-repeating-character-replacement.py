@@ -24,7 +24,7 @@ class Solution:
     
     
 # ooptimize sliding window solutuin class Solution:
-    def characterReplacement(self, s: str, k: int) -> int:
+    def characterReplacement1(self, s: str, k: int) -> int:
         res =  0
         n = len(s)
         right= 0 
@@ -51,8 +51,8 @@ class Solution:
                         del hashMap[s[left]]
 
 
-                     left+=1
-                     right+=1
+                    #  left+=1
+                    #  right+=1
             return res
  
          
